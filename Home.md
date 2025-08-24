@@ -1,4 +1,4 @@
-Here's a todo list of what's to be done before we can call the project "complete": (3/95 ~3.16%)
+Here's a todo list of what's to be done before we can call the project "complete": (4/96 ~4.17%)
 | Task | State |
 |------|-------|
 | Replace the toasts library by sonner (if possible) | TODO |
@@ -26,15 +26,16 @@ Here's a todo list of what's to be done before we can call the project "complete
 | Home:widget_selector | TODO |
 | Home:Kiosk | TODO |
 | Home:Setup | TODO |
-| Login:ForgorPassword | TODO |
-| Login | TODO |
-| Login:OpenIDRegistration | TODO |
-| Login:Registration | TODO |
-| Login:RemoteAuthDefug | TODO |
-| Login:ResetPassword | TODO |
+| Login:ForgotPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) | TODO |
+| Login ([add images](https://unsplash.com/fr/collections/1075017/road-)) | TODO |
+| Login:OpenIDRegistration ([add images](https://unsplash.com/fr/collections/1075017/road-)) | TODO |
+| Login:Registration ([add images](https://unsplash.com/fr/collections/1075017/road-)) | TODO |
+| Login:RemoteAuthDebug ([add images](https://unsplash.com/fr/collections/1075017/road-)) | TODO |
+| Login:ResetPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) | TODO |
 | Migration | TODO |
 | Shared:401 | TODO |
-| Shared:layout | TODO |
+| Shared:layout | IN PROGRESS |
+| Shared:nav | NEW ☑️ |
 | Shared:validation_scripts_partial | TODO |
 | Shared:Error | TODO |
 | Vehicle:Collision:collision_record_modal | TODO |
@@ -56,7 +57,7 @@ Here's a todo list of what's to be done before we can call the project "complete
 | Vehicle:Reminder:reminder_record_modal | TODO |
 | Vehicle:Reminder:reminder_records | TODO |
 | Vehicle:Service:service_record_modal | TODO |
-| Vehicle:Serivce:service_records | TODO |
+| Vehicle:Service:service_records | TODO |
 | Vehicle:Supply:supply_record_modal | TODO |
 | Vehicle:Supply:supply_records | TODO |
 | Vehicle:Supply:supply_requisition_history | TODO |
