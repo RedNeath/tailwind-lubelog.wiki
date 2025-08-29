@@ -1,11 +1,11 @@
-Here's a todo list of what's to be done before we can call the project "complete": (4/96 ~4.17%)
+Here's a todo list of what's to be done before we can call the project "complete": (5/96 ~5.21%)
 | Task | State |
 |------|-------|
 | Replace the toasts library by sonner (if possible) | TODO |
 | Create a new logo (2 formats) | ☑️ |
 | Admin:tokens | ☑️ |
 | Admin:users | ☑️ |
-| Admin | IN PROGRESS |
+| Admin | ☑️ |
 | API | TODO |
 | Home:account_modal | TODO |
 | Home:calendar | TODO |
