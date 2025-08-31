@@ -26,8 +26,8 @@ Here's a todo list of what's to be done before we can call the project "complete
 | Home:widget_selector | TODO |
 | Home:Kiosk | TODO |
 | Home:Setup | TODO |
-| Login:ForgotPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) | ☑️ |
-| Login ([add images](https://unsplash.com/fr/collections/1075017/road-)) | TODO |
+| Login:ForgotPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) | TODO |
+| Login ([add images](https://unsplash.com/fr/collections/1075017/road-)) | ☑️ |
 | Login:OpenIDRegistration ([add images](https://unsplash.com/fr/collections/1075017/road-)) | TODO |
 | Login:Registration ([add images](https://unsplash.com/fr/collections/1075017/road-)) | TODO |
 | Login:RemoteAuthDebug ([add images](https://unsplash.com/fr/collections/1075017/road-)) | TODO |
