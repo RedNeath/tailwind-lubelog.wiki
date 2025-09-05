@@ -1,4 +1,4 @@
-Here's a todo list of what's to be done before we can call the project "complete": (8/96 ~8.33%)
+Here's a todo list of what's to be done before we can call the project "complete": (9/96 ~9.38%)
 | Task | State |
 |------|-------|
 | Replace the toasts library by sonner (if possible) | TODO |
@@ -29,7 +29,7 @@ Here's a todo list of what's to be done before we can call the project "complete
 | Login:ForgotPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) | ☑️ |
 | Login ([add images](https://unsplash.com/fr/collections/1075017/road-)) | ☑️ |
 | Login:OpenIDRegistration ([add images](https://unsplash.com/fr/collections/1075017/road-)) | ☑️ |
-| Login:Registration ([add images](https://unsplash.com/fr/collections/1075017/road-)) | TODO |
+| Login:Registration ([add images](https://unsplash.com/fr/collections/1075017/road-)) | ☑️ |
 | Login:RemoteAuthDebug ([add images](https://unsplash.com/fr/collections/1075017/road-)) | TODO |
 | Login:ResetPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) | TODO |
 | Migration | TODO |
