@@ -1,4 +1,4 @@
-Here's a todo list of what's to be done before we can call the project "complete": (9/96 ~9.38%)
+Here's a todo list of what's to be done before we can call the project "complete": (10/96 ~10.42%)
 | Task | State |
 |------|-------|
 | Replace the toasts library by sonner (if possible) | TODO |
