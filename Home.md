@@ -30,7 +30,7 @@ Here's a todo list of what's to be done before we can call the project "complete
 | Login ([add images](https://unsplash.com/fr/collections/1075017/road-)) | ☑️ |
 | Login:OpenIDRegistration ([add images](https://unsplash.com/fr/collections/1075017/road-)) | ☑️ |
 | Login:Registration ([add images](https://unsplash.com/fr/collections/1075017/road-)) | ☑️ |
-| Login:RemoteAuthDebug ([add images](https://unsplash.com/fr/collections/1075017/road-)) | TODO |
+| Login:RemoteAuthDebug | ☑️ |
 | Login:ResetPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) | TODO |
 | Migration | TODO |
 | Shared:401 | TODO |
