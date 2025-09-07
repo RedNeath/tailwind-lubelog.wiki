@@ -1,4 +1,4 @@
-Here's a todo list of what's to be done before we can call the project "complete": (10/96 ~10.42%)
+Here's a todo list of what's to be done before we can call the project "complete": (11/96 ~11.46%)
 ### Kanban view
 | To do | In Progress | Done |
 |-------|-------------|------|
