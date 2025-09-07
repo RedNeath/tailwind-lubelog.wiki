@@ -2,7 +2,7 @@ Here's a todo list of what's to be done before we can call the project "complete
 ### Kanban view
 | To do | In Progress | Done |
 |-------|-------------|------|
-| Replace the toasts library by sonner (if possible) | Shared:layout | Create a new logo (2 formats) |
+| Replace the toasts library with sonner (if possible) | Shared:layout | Create a new logo (2 formats) |
 | API |  | Admin:tokens |
 | Home:account_modal |  | Admin:users |
 | Home:calendar |  | Admin |
@@ -92,7 +92,7 @@ ___
 ### Roadmap view
 | Task | State |
 |------|-------|
-| Replace the toasts library by sonner (if possible) | TODO |
+| Replace the toasts library with sonner (if possible) | TODO |
 | Create a new logo (2 formats) | ☑️ |
 | Admin:tokens | ☑️ |
 | Admin:users | ☑️ |
