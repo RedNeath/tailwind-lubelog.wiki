@@ -3,7 +3,7 @@ Here's a todo list of what's to be done before we can call the project "complete
 | To do | In Progress | Done |
 |-------|-------------|------|
 | Replace the toasts library by sonner (if possible) | Shared:layout | Create a new logo (2 formats) |
-| API | Login:ResetPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) | Admin:tokens |
+| API |  | Admin:tokens |
 | Home:account_modal |  | Admin:users |
 | Home:calendar |  | Admin |
 | Home:extra_fields |  | Login:ForgotPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
@@ -12,7 +12,7 @@ Here's a todo list of what's to be done before we can call the project "complete
 | Home:kiosk_plan |  | Login:Registration ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
 | Home:kiosk_reminder |  | Login:RemoteAuthDebug |
 | Home:locale_sample |  | Shared:nav |
-| Home:reminder_record_calendar_modal |  |  |
+| Home:reminder_record_calendar_modal |  | Login:ResetPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
 | Home:root_account_modal |  |  |
 | Home:settings |  |  |
 | Home:sponsors |  |  |
@@ -122,7 +122,7 @@ ___
 | Login:OpenIDRegistration ([add images](https://unsplash.com/fr/collections/1075017/road-)) | ☑️ |
 | Login:Registration ([add images](https://unsplash.com/fr/collections/1075017/road-)) | ☑️ |
 | Login:RemoteAuthDebug | ☑️ |
-| Login:ResetPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) | IN PROGRESS |
+| Login:ResetPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) | ☑️ |
 | Migration | TODO |
 | Shared:401 | TODO |
 | Shared:layout | IN PROGRESS |
