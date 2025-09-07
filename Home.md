@@ -3,17 +3,16 @@ Here's a todo list of what's to be done before we can call the project "complete
 | To do | In Progress | Done |
 |-------|-------------|------|
 | Replace the toasts library with sonner (if possible) | Shared:layout | Create a new logo (2 formats) |
-| API |  | Admin:tokens |
-| Home:account_modal |  | Admin:users |
-| Home:calendar |  | Admin |
-| Home:extra_fields |  | Login:ForgotPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
-| Home:garage_displays |  | Login ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
-| Home:kiosk |  | Login:OpenIDRegistration ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
-| Home:kiosk_plan |  | Login:Registration ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
-| Home:kiosk_reminder |  | Login:RemoteAuthDebug |
-| Home:locale_sample |  | Shared:nav |
-| Home:reminder_record_calendar_modal |  | Login:ResetPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
-| Home:root_account_modal |  |  |
+| Home:account_modal | API | Admin:tokens |
+| Home:calendar |  | Admin:users |
+| Home:extra_fields |  | Admin |
+| Home:garage_displays |  | Login:ForgotPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
+| Home:kiosk |  | Login ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
+| Home:kiosk_plan |  | Login:OpenIDRegistration ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
+| Home:kiosk_reminder |  | Login:Registration ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
+| Home:locale_sample |  | Login:RemoteAuthDebug |
+| Home:reminder_record_calendar_modal |  | Shared:nav |
+| Home:root_account_modal |  | Login:ResetPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
 | Home:settings |  |  |
 | Home:sponsors |  |  |
 | Home:translation_editor |  |  |
@@ -97,7 +96,7 @@ ___
 | Admin:tokens | ☑️ |
 | Admin:users | ☑️ |
 | Admin | ☑️ |
-| API | TODO |
+| API | IN PROGRESS |
 | Home:account_modal | TODO |
 | Home:calendar | TODO |
 | Home:extra_fields | TODO |
