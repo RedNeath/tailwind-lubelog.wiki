@@ -3,7 +3,7 @@ Here's a todo list of what's to be done before we can call the project "complete
 | To do | In Progress | Done |
 |-------|-------------|------|
 | Replace the toasts library with sonner (if possible) | Shared:layout | Create a new logo (2 formats) |
-| Home:account_modal | API (15/55 ~27.27%) | Admin:tokens |
+| Home:account_modal | API (16/55 ~29.09%) | Admin:tokens |
 | Home:calendar |  | Admin:users |
 | Home:extra_fields |  | Admin |
 | Home:garage_displays |  | Login:ForgotPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
@@ -97,7 +97,7 @@ ___
 | Admin:tokens | ☑️ |
 | Admin:users | ☑️ |
 | Admin | ☑️ |
-| API | IN PROGRESS (15/55 ~27.27%) |
+| API | IN PROGRESS (16/55 ~29.09%) |
 | Home:account_modal | TODO |
 | Home:calendar | TODO |
 | Home:extra_fields | TODO |
