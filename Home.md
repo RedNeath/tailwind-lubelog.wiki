@@ -1,9 +1,9 @@
-Here's a todo list of what's to be done before we can call the project "complete": (11/97 ~11.34%)
+Here's a todo list of what's to be done before we can call the project "complete": (12/97 ~12.37%)
 ### Kanban view
 | To do | In Progress | Done |
 |-------|-------------|------|
 | Replace the toasts library with sonner (if possible) | Shared:layout | Create a new logo (2 formats) |
-| Home:account_modal | API (39/55 ~70.91%) | Admin:tokens |
+| Home:account_modal |  | Admin:tokens |
 | Home:calendar |  | Admin:users |
 | Home:extra_fields |  | Admin |
 | Home:garage_displays |  | Login:ForgotPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
@@ -13,7 +13,7 @@ Here's a todo list of what's to be done before we can call the project "complete
 | Home:locale_sample |  | Login:RemoteAuthDebug |
 | Home:reminder_record_calendar_modal |  | Shared:nav |
 | Home:root_account_modal |  | Login:ResetPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
-| Home:settings |  |  |
+| Home:settings |  | API |
 | Home:sponsors |  |  |
 | Home:translation_editor |  |  |
 | Home:translations |  |  |
@@ -97,7 +97,7 @@ ___
 | Admin:tokens | ☑️ |
 | Admin:users | ☑️ |
 | Admin | ☑️ |
-| API | IN PROGRESS (39/55 ~70.91%) |
+| API | ☑️ |
 | Home:account_modal | TODO |
 | Home:calendar | TODO |
 | Home:extra_fields | TODO |
