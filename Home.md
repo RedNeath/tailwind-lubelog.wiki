@@ -1,4 +1,4 @@
-Here's a todo list of what's to be done before we can call the project "complete": (12/97 ~12.37%)
+Here's a todo list of what's to be done before we can call the project "complete": (12/98 ~12.24%)
 ### Kanban view
 | To do | In Progress | Done |
 |-------|-------------|------|
@@ -87,6 +87,7 @@ Here's a todo list of what's to be done before we can call the project "complete
 | view_imports |  |  |
 | view_start |  |  |
 | Improve get version route (wind logger & lube logger versions) |  |  |
+| Fix font display when not installed |  |  |
 
 ___
 ### Roadmap view
@@ -189,3 +190,4 @@ ___
 | view_imports | TODO |
 | view_start | TODO |
 | Improve get version route (wind logger & lube logger versions) | TODO |
+| Fix font display when not installed | TODO |
