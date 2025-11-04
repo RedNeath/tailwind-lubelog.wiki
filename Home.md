@@ -1,6 +1,6 @@
 Here's a todo list of what's to be done before we can call the project "complete": (13/98 ~13.27%)
 ### Kanban view
-| To do | In Progress | Done |
+| To do (84) | In Progress (1) | Done (13) |
 |-------|-------------|------|
 | Replace the toasts library with sonner (if possible) | Shared:layout | Create a new logo (2 formats) |
 | Home:account_modal |  | Admin:tokens |
