@@ -1,4 +1,4 @@
-Here's a todo list of what's to be done before we can call the project "complete": (12/98 ~12.24%)
+Here's a todo list of what's to be done before we can call the project "complete": (13/98 ~13.27%)
 ### Kanban view
 | To do | In Progress | Done |
 |-------|-------------|------|
@@ -14,7 +14,7 @@ Here's a todo list of what's to be done before we can call the project "complete
 | Home:reminder_record_calendar_modal |  | Shared:nav |
 | Home:root_account_modal |  | Login:ResetPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
 | Home:settings |  | API |
-| Home:sponsors |  |  |
+| Home:sponsors |  | Fix font display when not installed |
 | Home:translation_editor |  |  |
 | Home:translations |  |  |
 | Home:vehicle_extra_fields |  |  |
@@ -87,7 +87,6 @@ Here's a todo list of what's to be done before we can call the project "complete
 | view_imports |  |  |
 | view_start |  |  |
 | Improve get version route (wind logger & lube logger versions) |  |  |
-| Fix font display when not installed |  |  |
 
 ___
 ### Roadmap view
@@ -190,4 +189,4 @@ ___
 | view_imports | TODO |
 | view_start | TODO |
 | Improve get version route (wind logger & lube logger versions) | TODO |
-| Fix font display when not installed | TODO |
+| Fix font display when not installed | ☑️ |
