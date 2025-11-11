@@ -1,25 +1,23 @@
-Here's a todo list of what's to be done before we can call the project "complete": (14/98 ~14.29%)
+Here's a todo list of what's to be done before we can call the project "complete": (16/98 ~16.33%)
 ### Kanban view
-| To do (83) | In Progress (1) | Done (14) |
+| To do (81) | In Progress (1) | Done (16) |
 |-------|-------------|------|
 | Replace the toasts library with sonner (if possible) | Shared:layout | Create a new logo (2 formats) |
-| Home:calendar |  | Admin:tokens |
-| Home:extra_fields |  | Admin:users |
-| Home:garage_displays |  | Admin |
-| Home:kiosk |  | Login:ForgotPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
-| Home:kiosk_plan |  | Login ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
-| Home:kiosk_reminder |  | Login:OpenIDRegistration ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
-| Home:locale_sample |  | Login:Registration ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
-| Home:reminder_record_calendar_modal |  | Login:RemoteAuthDebug |
-| Home:root_account_modal |  | Shared:nav |
-| Home:settings |  | Login:ResetPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
-| Home:sponsors |  | API |
-| Home:translation_editor |  | Fix font display when not installed |
-| Home:translations |  | Home:account_modal |
-| Home:vehicle_extra_fields |  |  |
-| Home:vehicle_selector |  |  |
-| Home:widget_selector |  |  |
-| Home:Kiosk |  |  |
+| Home:extra_fields |  | Admin:tokens |
+| Home:garage_displays |  | Admin:users |
+| Home:kiosk |  | Admin |
+| Home:kiosk_plan |  | Login:ForgotPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
+| Home:kiosk_reminder |  | Login ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
+| Home:locale_sample |  | Login:OpenIDRegistration ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
+| Home:root_account_modal |  | Login:Registration ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
+| Home:settings |  | Login:RemoteAuthDebug |
+| Home:sponsors |  | Shared:nav |
+| Home:translation_editor |  | Login:ResetPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
+| Home:translations |  | API |
+| Home:vehicle_extra_fields |  | Fix font display when not installed |
+| Home:vehicle_selector |  | Home:account_modal |
+| Home:widget_selector |  | Home:calendar |
+| Home:Kiosk |  | Home:reminder_record_calendar_modal |
 | Home:Setup |  |  |
 | Migration |  |  |
 | Shared:401 |  |  |
@@ -98,14 +96,14 @@ ___
 | Admin | ☑️ |
 | API | ☑️ |
 | Home:account_modal | ☑️ |
-| Home:calendar | TODO |
+| Home:calendar | ☑️ |
 | Home:extra_fields | TODO |
 | Home:garage_displays | TODO |
 | Home:kiosk | TODO |
 | Home:kiosk_plan | TODO |
 | Home:kiosk_reminder | TODO |
 | Home:locale_sample | TODO |
-| Home:reminder_record_calendar_modal | TODO |
+| Home:reminder_record_calendar_modal | ☑️ |
 | Home:root_account_modal | TODO |
 | Home:settings | TODO |
 | Home:sponsors | TODO |
