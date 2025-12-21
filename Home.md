@@ -1,31 +1,30 @@
-Here's a todo list of what's to be done before we can call the project "complete": (22/98 ~22.45%)
+Here's a todo list of what's to be done before we can call the project "complete": (23/98 ~23.47%)
 ### Kanban view
-| To do (75) | In Progress (1) | Done (22) |
+| To do (74) | In Progress (1) | Done (23) |
 |-------|-------------|------|
 | Replace the toasts library with sonner (if possible) | Shared:layout | Create a new logo (2 formats) |
 | Home:locale_sample |  | Admin:tokens |
-| Home:root_account_modal |  | Admin:users |
-| Home:settings |  | Admin |
-| Home:sponsors |  | Login:ForgotPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
-| Home:translation_editor |  | Login ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
-| Home:translations |  | Login:OpenIDRegistration ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
-| Home:vehicle_extra_fields |  | Login:Registration ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
-| Home:vehicle_selector |  | Login:RemoteAuthDebug |
-| Home:widget_selector |  | Shared:nav |
-| Home:Setup |  | Login:ResetPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
-| Migration |  | API |
-| Shared:401 |  | Fix font display when not installed |
-| Shared:nav |  | Home:account_modal |
-| Shared:validation_scripts_partial |  | Home:calendar |
-| Shared:Error |  | Home:reminder_record_calendar_modal |
-| Vehicle:Collision:collision_record_modal |  | Home:extra_fields |
-| Vehicle:Collision:collision_records |  | Home:garage_displays |
-| Vehicle:Gas:gas |  | Home:kiosk |
-| Vehicle:Gas:gas_modal |  | Home:kiosk_plan |
-| Vehicle:Gas:gas_records_modal |  | Home:kiosk_reminder |
-| Vehicle:Note:note_modal |  | Home:Kiosk |
-| Vehicle:Note:notes |  |  |
-| Vehicle:Odometer:odometer_record_modal |  |  |
+| Home:settings |  | Admin:users |
+| Home:sponsors |  | Admin |
+| Home:translation_editor |  | Login:ForgotPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
+| Home:translations |  | Login ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
+| Home:vehicle_extra_fields |  | Login:OpenIDRegistration ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
+| Home:vehicle_selector |  | Login:Registration ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
+| Home:widget_selector |  | Login:RemoteAuthDebug |
+| Home:Setup |  | Shared:nav |
+| Migration |  | Login:ResetPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
+| Shared:401 |  | API |
+| Shared:nav |  | Fix font display when not installed |
+| Shared:validation_scripts_partial |  | Home:account_modal |
+| Shared:Error |  | Home:calendar |
+| Vehicle:Collision:collision_record_modal |  | Home:reminder_record_calendar_modal |
+| Vehicle:Collision:collision_records |  | Home:extra_fields |
+| Vehicle:Gas:gas |  | Home:garage_displays |
+| Vehicle:Gas:gas_modal |  | Home:kiosk |
+| Vehicle:Gas:gas_records_modal |  | Home:kiosk_plan |
+| Vehicle:Note:note_modal |  | Home:kiosk_reminder |
+| Vehicle:Note:notes |  | Home:Kiosk |
+| Vehicle:Odometer:odometer_record_modal |  | Home:root_account_modal |
 | Vehicle:Odometer:odometer_records |  |  |
 | Vehicle:Odometer:odometer_records_modal |  |  |
 | Vehicle:Plan:plan_order_supplies |  |  |
@@ -98,7 +97,7 @@ ___
 | Home:kiosk_reminder | ☑️ |
 | Home:locale_sample | TODO |
 | Home:reminder_record_calendar_modal | ☑️ |
-| Home:root_account_modal | TODO |
+| Home:root_account_modal | ☑️ |
 | Home:settings | TODO |
 | Home:sponsors | TODO |
 | Home:translation_editor | TODO |
