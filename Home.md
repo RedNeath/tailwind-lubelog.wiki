@@ -1,6 +1,6 @@
-Here's a todo list of what's to be done before we can call the project "complete": (24/98 ~24.49%)
+Here's a todo list of what's to be done before we can call the project "complete": (25/98 ~25.51%)
 ### Kanban view
-| To do (73) | In Progress (1) | Done (24) |
+| To do (72) | In Progress (1) | Done (25) |
 |-------|-------------|------|
 | Replace the toasts library with sonner (if possible) | Shared:layout | Create a new logo (2 formats) |
 | Home:locale_sample |  | Admin:tokens |
@@ -26,7 +26,7 @@ Here's a todo list of what's to be done before we can call the project "complete
 | Vehicle:Odometer:odometer_record_modal |  | Home:Kiosk |
 | Vehicle:Odometer:odometer_records |  | Home:root_account_modal |
 | Vehicle:Odometer:odometer_records_modal |  | Home:settings |
-| Vehicle:Plan:plan_order_supplies |  |  |
+| Vehicle:Plan:plan_order_supplies |  | Improve get version route (wind logger & lube logger versions) |
 | Vehicle:Plan:plan_record_item |  |  |
 | Vehicle:Plan:plan_record_modal |  |  |
 | Vehicle:Plan:plan_records |  |  |
@@ -75,7 +75,6 @@ Here's a todo list of what's to be done before we can call the project "complete
 | Vehicle |  |  |
 | view_imports |  |  |
 | view_start |  |  |
-| Improve get version route (wind logger & lube logger versions) |  |  |
 
 ___
 ### Roadmap view
@@ -177,5 +176,5 @@ ___
 | Vehicle | TODO |
 | view_imports | TODO |
 | view_start | TODO |
-| Improve get version route (wind logger & lube logger versions) | TODO |
+| Improve get version route (wind logger & lube logger versions) | ☑️ |
 | Fix font display when not installed | ☑️ |
