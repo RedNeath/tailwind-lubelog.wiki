@@ -1,34 +1,33 @@
-Here's a todo list of what's to be done before we can call the project "complete": (25/98 ~25.51%)
+Here's a todo list of what's to be done before we can call the project "complete": (26/98 ~26.53%)
 ### Kanban view
-| To do (72) | In Progress (1) | Done (25) |
+| To do (71) | In Progress (1) | Done (26) |
 |-------|-------------|------|
 | Replace the toasts library with sonner (if possible) | Shared:layout | Create a new logo (2 formats) |
 | Home:locale_sample |  | Admin:tokens |
 | Home:sponsors |  | Admin:users |
-| Home:translation_editor |  | Admin |
-| Home:translations |  | Login:ForgotPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
-| Home:vehicle_extra_fields |  | Login ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
-| Home:vehicle_selector |  | Login:OpenIDRegistration ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
-| Home:widget_selector |  | Login:Registration ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
-| Home:Setup |  | Login:RemoteAuthDebug |
-| Migration |  | Shared:nav |
-| Shared:401 |  | Login:ResetPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
-| Shared:nav |  | API |
-| Shared:validation_scripts_partial |  | Fix font display when not installed |
-| Shared:Error |  | Home:account_modal |
-| Vehicle:Collision:collision_record_modal |  | Home:calendar |
-| Vehicle:Collision:collision_records |  | Home:reminder_record_calendar_modal |
-| Vehicle:Gas:gas |  | Home:extra_fields |
-| Vehicle:Gas:gas_modal |  | Home:garage_displays |
-| Vehicle:Gas:gas_records_modal |  | Home:kiosk |
-| Vehicle:Note:note_modal |  | Home:kiosk_plan |
-| Vehicle:Note:notes |  | Home:kiosk_reminder |
-| Vehicle:Odometer:odometer_record_modal |  | Home:Kiosk |
-| Vehicle:Odometer:odometer_records |  | Home:root_account_modal |
-| Vehicle:Odometer:odometer_records_modal |  | Home:settings |
-| Vehicle:Plan:plan_order_supplies |  | Improve get version route (wind logger & lube logger versions) |
-| Vehicle:Plan:plan_record_item |  |  |
-| Vehicle:Plan:plan_record_modal |  |  |
+| Home:translations |  | Admin |
+| Home:vehicle_extra_fields |  | Login:ForgotPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
+| Home:vehicle_selector |  | Login ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
+| Home:widget_selector |  | Login:OpenIDRegistration ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
+| Home:Setup |  | Login:Registration ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
+| Migration |  | Login:RemoteAuthDebug |
+| Shared:401 |  | Shared:nav |
+| Shared:nav |  | Login:ResetPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
+| Shared:validation_scripts_partial |  | API |
+| Shared:Error |  | Fix font display when not installed |
+| Vehicle:Collision:collision_record_modal |  | Home:account_modal |
+| Vehicle:Collision:collision_records |  | Home:calendar |
+| Vehicle:Gas:gas |  | Home:reminder_record_calendar_modal |
+| Vehicle:Gas:gas_modal |  | Home:extra_fields |
+| Vehicle:Gas:gas_records_modal |  | Home:garage_displays |
+| Vehicle:Note:note_modal |  | Home:kiosk |
+| Vehicle:Note:notes |  | Home:kiosk_plan |
+| Vehicle:Odometer:odometer_record_modal |  | Home:kiosk_reminder |
+| Vehicle:Odometer:odometer_records |  | Home:Kiosk |
+| Vehicle:Odometer:odometer_records_modal |  | Home:root_account_modal |
+| Vehicle:Plan:plan_order_supplies |  | Home:settings |
+| Vehicle:Plan:plan_record_item |  | Improve get version route (wind logger & lube logger versions) |
+| Vehicle:Plan:plan_record_modal |  | Home:translation_editor |
 | Vehicle:Plan:plan_records |  |  |
 | Vehicle:Plan:plan_record_template_edit_modal |  |  |
 | Vehicle:Plan:plan_record_template_modal |  |  |
@@ -98,7 +97,7 @@ ___
 | Home:root_account_modal | ☑️ |
 | Home:settings | ☑️ |
 | Home:sponsors | TODO |
-| Home:translation_editor | TODO |
+| Home:translation_editor | ☑️ |
 | Home:translations | TODO |
 | Home:vehicle_extra_fields | TODO |
 | Home:vehicle_selector | TODO |
