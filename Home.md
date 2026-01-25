@@ -3,7 +3,7 @@ Here's a todo list of what's to be done before we can call the project "complete
 | To do (70) | In Progress (2) | Done (26) |
 |-------|-------------|------|
 | Replace the toasts library with sonner (if possible) | Shared:layout | Create a new logo (2 formats) |
-| Home:locale_sample | Home:translations | Admin:tokens |
+| Home:locale_sample |  | Admin:tokens |
 | Home:sponsors |  | Admin:users |
 | Home:vehicle_extra_fields |  | Admin |
 | Home:vehicle_selector |  | Login:ForgotPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
@@ -28,7 +28,7 @@ Here's a todo list of what's to be done before we can call the project "complete
 | Vehicle:Plan:plan_record_modal |  | Home:settings |
 | Vehicle:Plan:plan_records |  | Improve get version route (wind logger & lube logger versions) |
 | Vehicle:Plan:plan_record_template_edit_modal |  | Home:translation_editor |
-| Vehicle:Plan:plan_record_template_modal |  |  |
+| Vehicle:Plan:plan_record_template_modal |  | Home:translations |
 | Vehicle:Reminder:reminder_record_modal |  |  |
 | Vehicle:Reminder:reminder_records |  |  |
 | Vehicle:Service:service_record_modal |  |  |
@@ -96,7 +96,7 @@ ___
 | Home:settings | ☑️ |
 | Home:sponsors | TODO |
 | Home:translation_editor | ☑️ |
-| Home:translations | IN PROGRESS |
+| Home:translations | ☑️ |
 | Home:vehicle_extra_fields | TODO |
 | Home:vehicle_selector | TODO |
 | Home:widget_selector | TODO |
