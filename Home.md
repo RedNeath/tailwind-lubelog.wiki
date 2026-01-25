@@ -11,24 +11,23 @@ Here's a todo list of what's to be done before we can call the project "complete
 | Home:Setup |  | Login:OpenIDRegistration ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
 | Migration |  | Login:Registration ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
 | Shared:401 |  | Login:RemoteAuthDebug |
-| Shared:nav |  | Shared:nav |
-| Shared:validation_scripts_partial |  | Login:ResetPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
-| Shared:Error |  | API |
-| Vehicle:Collision:collision_record_modal |  | Fix font display when not installed |
-| Vehicle:Collision:collision_records |  | Home:account_modal |
-| Vehicle:Gas:gas |  | Home:calendar |
-| Vehicle:Gas:gas_modal |  | Home:reminder_record_calendar_modal |
-| Vehicle:Gas:gas_records_modal |  | Home:extra_fields |
-| Vehicle:Note:note_modal |  | Home:garage_displays |
-| Vehicle:Note:notes |  | Home:kiosk |
-| Vehicle:Odometer:odometer_record_modal |  | Home:kiosk_plan |
-| Vehicle:Odometer:odometer_records |  | Home:kiosk_reminder |
-| Vehicle:Odometer:odometer_records_modal |  | Home:Kiosk |
-| Vehicle:Plan:plan_order_supplies |  | Home:root_account_modal |
-| Vehicle:Plan:plan_record_item |  | Home:settings |
-| Vehicle:Plan:plan_record_modal |  | Improve get version route (wind logger & lube logger versions) |
-| Vehicle:Plan:plan_records |  | Home:translation_editor |
-| Vehicle:Plan:plan_record_template_edit_modal |  |  |
+| Shared:validation_scripts_partial |  | Shared:nav |
+| Shared:Error |  | Login:ResetPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
+| Vehicle:Collision:collision_record_modal |  | API |
+| Vehicle:Collision:collision_records |  | Fix font display when not installed |
+| Vehicle:Gas:gas |  | Home:account_modal |
+| Vehicle:Gas:gas_modal |  | Home:calendar |
+| Vehicle:Gas:gas_records_modal |  | Home:reminder_record_calendar_modal |
+| Vehicle:Note:note_modal |  | Home:extra_fields |
+| Vehicle:Note:notes |  | Home:garage_displays |
+| Vehicle:Odometer:odometer_record_modal |  | Home:kiosk |
+| Vehicle:Odometer:odometer_records |  | Home:kiosk_plan |
+| Vehicle:Odometer:odometer_records_modal |  | Home:kiosk_reminder |
+| Vehicle:Plan:plan_order_supplies |  | Home:Kiosk |
+| Vehicle:Plan:plan_record_item |  | Home:root_account_modal |
+| Vehicle:Plan:plan_record_modal |  | Home:settings |
+| Vehicle:Plan:plan_records |  | Improve get version route (wind logger & lube logger versions) |
+| Vehicle:Plan:plan_record_template_edit_modal |  | Home:translation_editor |
 | Vehicle:Plan:plan_record_template_modal |  |  |
 | Vehicle:Reminder:reminder_record_modal |  |  |
 | Vehicle:Reminder:reminder_records |  |  |
