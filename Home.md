@@ -1,41 +1,40 @@
-Here's a todo list of what's to be done before we can call the project "complete": (32/98 ~32.65%)
+Here's a todo list of what's to be done before we can call the project "complete": (33/98 ~33.67%)
 ### Kanban view
 | To do (66) | In Progress (1) | Done (31) |
 |-------|-------------|------|
 | Replace the toasts library with sonner (if possible) | Shared:layout | Create a new logo (2 formats) |
 | Home:sponsors |  | Admin:tokens |
 | Home:vehicle_selector |  | Admin:users |
-| Shared:401 |  | Admin |
-| Shared:validation_scripts_partial |  | Login:ForgotPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
-| Shared:Error |  | Login ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
-| Vehicle:Collision:collision_record_modal |  | Login:OpenIDRegistration ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
-| Vehicle:Collision:collision_records |  | Login:Registration ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
-| Vehicle:Gas:gas |  | Login:RemoteAuthDebug |
-| Vehicle:Gas:gas_modal |  | Shared:nav |
-| Vehicle:Gas:gas_records_modal |  | Login:ResetPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
-| Vehicle:Note:note_modal |  | API |
-| Vehicle:Note:notes |  | Fix font display when not installed |
-| Vehicle:Odometer:odometer_record_modal |  | Home:account_modal |
-| Vehicle:Odometer:odometer_records |  | Home:calendar |
-| Vehicle:Odometer:odometer_records_modal |  | Home:reminder_record_calendar_modal |
-| Vehicle:Plan:plan_order_supplies |  | Home:extra_fields |
-| Vehicle:Plan:plan_record_item |  | Home:garage_displays |
-| Vehicle:Plan:plan_record_modal |  | Home:kiosk |
-| Vehicle:Plan:plan_records |  | Home:kiosk_plan |
-| Vehicle:Plan:plan_record_template_edit_modal |  | Home:kiosk_reminder |
-| Vehicle:Plan:plan_record_template_modal |  | Home:Kiosk |
-| Vehicle:Reminder:reminder_record_modal |  | Home:root_account_modal |
-| Vehicle:Reminder:reminder_records |  | Home:settings |
-| Vehicle:Service:service_record_modal |  | Improve get version route (wind logger & lube logger versions) |
-| Vehicle:Service:service_records |  | Home:translation_editor |
-| Vehicle:Supply:supply_record_modal |  | Home:translations |
-| Vehicle:Supply:supply_records |  | Home:vehicle_extra_fields |
-| Vehicle:Supply:supply_requisition_history |  | Home:widget_editor |
-| Vehicle:Supply:supply_store |  | Home:locale_sample |
-| Vehicle:Supply:supply_usage |  | Home:Setup |
-| Vehicle:Tax:tax_record_modal |  | Migration |
-| Vehicle:Tax:tax_records |  |  |
-| Vehicle:Upgrade:upgrade_record_modal |  |  |
+| Shared:validation_scripts_partial |  | Admin |
+| Shared:Error |  | Login:ForgotPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
+| Vehicle:Collision:collision_record_modal |  | Login ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
+| Vehicle:Collision:collision_records |  | Login:OpenIDRegistration ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
+| Vehicle:Gas:gas |  | Login:Registration ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
+| Vehicle:Gas:gas_modal |  | Login:RemoteAuthDebug |
+| Vehicle:Gas:gas_records_modal |  | Shared:nav |
+| Vehicle:Note:note_modal |  | Login:ResetPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
+| Vehicle:Note:notes |  | API |
+| Vehicle:Odometer:odometer_record_modal |  | Fix font display when not installed |
+| Vehicle:Odometer:odometer_records |  | Home:account_modal |
+| Vehicle:Odometer:odometer_records_modal |  | Home:calendar |
+| Vehicle:Plan:plan_order_supplies |  | Home:reminder_record_calendar_modal |
+| Vehicle:Plan:plan_record_item |  | Home:extra_fields |
+| Vehicle:Plan:plan_record_modal |  | Home:garage_displays |
+| Vehicle:Plan:plan_records |  | Home:kiosk |
+| Vehicle:Plan:plan_record_template_edit_modal |  | Home:kiosk_plan |
+| Vehicle:Plan:plan_record_template_modal |  | Home:kiosk_reminder |
+| Vehicle:Reminder:reminder_record_modal |  | Home:Kiosk |
+| Vehicle:Reminder:reminder_records |  | Home:root_account_modal |
+| Vehicle:Service:service_record_modal |  | Home:settings |
+| Vehicle:Service:service_records |  | Improve get version route (wind logger & lube logger versions) |
+| Vehicle:Supply:supply_record_modal |  | Home:translation_editor |
+| Vehicle:Supply:supply_records |  | Home:translations |
+| Vehicle:Supply:supply_requisition_history |  | Home:vehicle_extra_fields |
+| Vehicle:Supply:supply_store |  | Home:widget_editor |
+| Vehicle:Supply:supply_usage |  | Home:locale_sample |
+| Vehicle:Tax:tax_record_modal |  | Home:Setup |
+| Vehicle:Tax:tax_records |  | Migration |
+| Vehicle:Upgrade:upgrade_record_modal |  | Shared:401 |
 | Vehicle:Upgrade:upgrade_records |  |  |
 | Vehicle:attachment_column |  |  |
 | Vehicle:bulk_data_importer |  |  |
@@ -104,7 +103,7 @@ ___
 | Login:RemoteAuthDebug | ☑️ |
 | Login:ResetPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) | ☑️ |
 | Migration | ☑️ |
-| Shared:401 | TODO |
+| Shared:401 | ☑️ |
 | Shared:layout | IN PROGRESS |
 | Shared:nav | NEW ☑️ |
 | Shared:validation_scripts_partial | TODO |
