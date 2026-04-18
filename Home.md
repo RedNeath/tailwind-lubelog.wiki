@@ -1,9 +1,9 @@
-Here's a todo list of what's to be done before we can call the project "complete": (35/98 ~35.71%)
+Here's a todo list of what's to be done before we can call the project "complete": (37/100 37%)
 ### Kanban view
-| To do (62) | In Progress (1) | Done (35) |
+| To do (61) | In Progress (2) | Done (37) |
 |-------|-------------|------|
 | Replace the toasts library with sonner (if possible) | Shared:layout | Create a new logo (2 formats) |
-| Home:sponsors |  | Admin:tokens |
+| Home:sponsors | Vehicle | Admin:tokens |
 | Home:vehicle_selector |  | Admin:users |
 | Vehicle:Collision:collision_record_modal |  | Admin |
 | Vehicle:Collision:collision_records |  | Login:ForgotPassword ([add images](https://unsplash.com/fr/collections/1075017/road-)) |
@@ -37,8 +37,8 @@ Here's a todo list of what's to be done before we can call the project "complete
 | Vehicle:attachment_column |  | Shared:401 |
 | Vehicle:bulk_data_importer |  | Shared:validation_scripts_partial |
 | Vehicle:collaborators |  | Shared:Error |
-| Vehicle:cost_distance_table_report |  |  |
-| Vehicle:cost_make_up_report |  |  |
+| Vehicle:cost_distance_table_report |  | Vehicle:vehicleNav |
+| Vehicle:cost_make_up_report |  | Vehicle:mobileVehicleNav |
 | Vehicle:cost_table_report |  |  |
 | Vehicle:extra_field |  |  |
 | Vehicle:extra_field_multiple |  |  |
@@ -61,7 +61,6 @@ Here's a todo list of what's to be done before we can call the project "complete
 | Vehicle:vehicle_history |  |  |
 | Vehicle:vehicle_image_map |  |  |
 | Vehicle:vehicle_modal |  |  |
-| Vehicle |  |  |
 | view_imports |  |  |
 | view_start |  |  |
 
@@ -162,7 +161,9 @@ ___
 | Vehicle:vehicle_history | TODO |
 | Vehicle:vehicle_image_map | TODO |
 | Vehicle:vehicle_modal | TODO |
-| Vehicle | TODO |
+| Vehicle | IN PROGRESS |
+| Vehicle:vehicleNav | NEW ☑️ |
+| Vehicle:mobileVehicleNav | NEW ☑️ |
 | view_imports | TODO |
 | view_start | TODO |
 | Improve get version route (wind logger & lube logger versions) | ☑️ |
